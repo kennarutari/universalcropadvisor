@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TaniSmart</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>TaniSmart</h1>
+        <p class="subtitle">Check The Ideal Day To Plant Seeds!</p>
+      </header>
+      <main>
+        <div class="input-card">
+          <h2>Check Today's Weather</h2>
+
+          <div class="input-group">
+            <label for="locationInput">Your Location:</label>
+            <input
+              type="text"
+              id="locationInput"
+              placeholder="Type your location...."
+            />
+
+            <button id="checkButton" onclick="checkPlantingConditions()">
+              Check Weather Condition
+            </button>
+          </div>
+        </div>
+
+        <div id="resultsContainer"></div>
+      </main>
+      <footer>Uses Universal Farming Principles & Works Universally</footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
